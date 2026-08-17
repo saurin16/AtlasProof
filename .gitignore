@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+*.pyc
+*.db
+uploads/
+test_uploads/
+node_modules/
+.next/
+playwright-report/
+test-results/
+*.tsbuildinfo
+demo/documents/*.pdf
+!demo/documents/.gitkeep
